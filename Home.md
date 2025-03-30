@@ -1,0 +1,1 @@
+1. Attribute `value` is meant for displaying data to user. Attribute `absoluteValue` is meant for doing the calculations.
